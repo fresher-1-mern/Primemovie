@@ -1,0 +1,10 @@
+/* @import "tailwindcss"; */
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+.Main-Body{
+    background-color: #141921;
+}

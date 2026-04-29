@@ -1,0 +1,74 @@
+.logo{
+    align-self: baseline;
+    padding-top: 4px;
+    margin-right: 5px;
+}
+
+.Navigation-Container{
+    font-family:sans-serif;
+    position: sticky;
+    top:0px;
+    margin: 0 15px;
+    display: flex;
+    padding: 20px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    background-color: #141921;
+    color: white;
+    font-size: medium;
+    font-weight: bold;
+}
+
+.Menu{
+    margin-top: 8px;
+    width: 20px;
+    height: 20px;
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    cursor: pointer;
+}
+
+.Menu > div{
+    width: 3px;
+    height: 3px;
+    border-radius: 50%;
+    background-color: white;
+}
+
+.Navigation-Container > div{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.Navigation-Container > div .btn-Join-prime{
+    width: 82px;
+    height: 40px;
+    padding: 0px 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #197fd3;
+    border: none;
+    border-radius: 4px;
+}
+
+.Navigation-Container > div .btn-Join-prime span {
+    color: white;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.Navigation-flexbox{
+    width: 100%;
+    display:flex;
+    align-items: center;
+    gap:20px;
+    list-style: none;
+}
+
+.Navigation-flexbox > div{
+    width:1px;
+    height: 50%;
+    background-color: white;
+}
